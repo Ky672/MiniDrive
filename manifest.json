@@ -1,0 +1,58 @@
+{
+  "version": "2.0.3",
+  "versionCode": 203,
+  "publishedAt": "2026-12-09T21:12:34Z",
+  "releaseNotes": "MiniDrive v2.0.3 : Migration des mises a jour automatiques (Desktop Windows/Linux, Android et page Web) vers GitHub Releases (Ky672/MiniDrive) avec verification stricte SHA-256 + liste blanche HTTPS et copie de secours conservee sur le NAS (Applications-MiniDrive).",
+  "artifacts": [
+    {
+      "platform": "windows",
+      "arch": "amd64",
+      "kind": "binary",
+      "filename": "MiniDrive-Portable-Windows-x64.exe",
+      "sizeBytes": 20350976,
+      "sha256": "166832299241adeceeec69c11c7db05edccb1a8abb62b2408f7b906ec0fcbc36"
+    },
+    {
+      "platform": "windows",
+      "arch": "arm64",
+      "kind": "binary",
+      "filename": "MiniDrive-Portable-Windows-arm64.exe",
+      "sizeBytes": 18797056,
+      "sha256": "da0423e5f9580025f343bf25cc41180be119907493e6c096ff80c6749a8cb75d"
+    },
+    {
+      "platform": "linux",
+      "arch": "amd64",
+      "kind": "tar.gz",
+      "filename": "MiniDrive-Linux-x64.tar.gz",
+      "sizeBytes": 7854090,
+      "sha256": "183125171f93d06953d2dce7cc461d9ec47dea7db6e3a50ee57c71c062659afb",
+      "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
+    },
+    {
+      "platform": "linux",
+      "arch": "arm64",
+      "kind": "tar.gz",
+      "filename": "MiniDrive-Linux-arm64.tar.gz",
+      "sizeBytes": 5825644,
+      "sha256": "d8f62894c5f86e44b66c3c566ef5a8676f444e5fe909a9a211e73eedfbc0410c",
+      "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
+    },
+    {
+      "platform": "android",
+      "arch": "arm64",
+      "kind": "apk",
+      "filename": "MiniDrive-Android-arm64-v2.0.3.apk",
+      "sizeBytes": 11182365,
+      "sha256": "e63e873be2ca540342ab821a955ae401852212d5275a21e922aabcd202b46f93"
+    },
+    {
+      "platform": "android",
+      "arch": "universal",
+      "kind": "apk",
+      "filename": "MiniDrive-Android-Universal-v2.0.3.apk",
+      "sizeBytes": 28581728,
+      "sha256": "300049a56ea8949bff24b4a6fadeec0d4a61ca14b1010b135ad667e0cd22f029"
+    }
+  ]
+}

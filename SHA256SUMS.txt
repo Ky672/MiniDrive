@@ -1,0 +1,9 @@
+da0423e5f9580025f343bf25cc41180be119907493e6c096ff80c6749a8cb75d  windows/MiniDrive-Portable-Windows-arm64.exe
+166832299241adeceeec69c11c7db05edccb1a8abb62b2408f7b906ec0fcbc36  windows/MiniDrive-Portable-Windows-x64.exe
+6a3dd39397e5967df431d376a4df4fac4431347165c5e7c6537bc8d49d392ac5  windows/MiniDrive-Setup-v2.0.3-Windows.exe
+d8f62894c5f86e44b66c3c566ef5a8676f444e5fe909a9a211e73eedfbc0410c  linux/MiniDrive-Linux-arm64.tar.gz
+183125171f93d06953d2dce7cc461d9ec47dea7db6e3a50ee57c71c062659afb  linux/MiniDrive-Linux-x64.tar.gz
+8a51f8d32f038f9a7dafaacaca501ed1fa75819969e873f4f477f3d214ff444b  linux/minidrive-desktop_2.0.3_amd64.deb
+f06e5f9e2ef9c21c7eb4ee6d6db15c676c25e77975727703153f3c323da99491  linux/minidrive-desktop_2.0.3_arm64.deb
+300049a56ea8949bff24b4a6fadeec0d4a61ca14b1010b135ad667e0cd22f029  android/MiniDrive-Android-Universal-v2.0.3.apk
+e63e873be2ca540342ab821a955ae401852212d5275a21e922aabcd202b46f93  android/MiniDrive-Android-arm64-v2.0.3.apk
