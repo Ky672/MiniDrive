@@ -4,7 +4,7 @@
 
 MiniDrive est une plateforme personnelle de stockage, de partage et de collaboration auto-hébergée, développée en **Go**, **React / TypeScript / Tailwind CSS** et **SQLite**, accompagnée de clients natifs **Windows**, **Linux** (Wails v2), **Android** et d'une application Web **PWA** pour **macOS / iOS**.
 
-> Ce dépôt public présente le projet et distribue les **Releases officielles** ainsi que les **mises à jour automatiques signées par empreinte SHA-256**. Le code source complet et les configurations d'infrastructure restent dans un dépôt privé.
+> Ce dépôt distribue la présentation du projet, les **Releases officielles** ainsi que les **mises à jour automatiques vérifiées par empreinte SHA-256**.
 
 ---
 
@@ -19,8 +19,6 @@ flowchart TD
     Core --> Modules["Modules intégrés : Bureautique locale (WOPI), Streaming Média, Impression & Numérisation"]
     Clients -. "Mises à jour auto (HTTPS + SHA-256)" .-> GH["GitHub Releases (Ky672/MiniDrive)"]
 ```
-
-*Ce schéma illustre l'architecture logique générale sans exposer de topologie réseau, d'adresses internes ni de règles de filtrage.*
 
 ---
 
@@ -67,6 +65,6 @@ sha256sum -c SHA256SUMS.txt --ignore-missing
 
 ---
 
-## Périmètre & Sécurité
+## À propos
 
-MiniDrive est un projet personnel développé dans un cadre d'apprentissage et d'auto-hébergement. Par souci de sécurité, ce dépôt public ne contient volontairement ni code source interne, ni adresses IP, ni noms de domaine privés, ni identifiants, ni fichiers de configuration spécifiques à une infrastructure réelle.
+MiniDrive est un projet personnel de cloud privé auto-hébergé, conçu dans une démarche d'apprentissage, d'administration système et de développement applicatif multiplateforme.
