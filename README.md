@@ -44,15 +44,15 @@ flowchart TD
 
 ---
 
-## Télécharger MiniDrive (v2.1.0)
+## Télécharger MiniDrive (v2.1.1)
 
 Les installateurs officiels sont disponibles dans la section **[GitHub Releases](https://github.com/Ky672/MiniDrive/releases/latest)** :
 
 | Plateforme | Paquets disponibles | Recommandation |
 | :--- | :--- | :--- |
-| **Windows 10/11** | `MiniDrive-Setup-v2.1.0-Windows.exe` · `MiniDrive-Portable-Windows-x64.exe` · `MiniDrive-Portable-Windows-arm64.exe` | Installateur natif WebView2 (`.exe`) |
-| **Linux** | `minidrive-desktop_2.1.0_amd64.deb` · `minidrive-desktop_2.1.0_arm64.deb` · `MiniDrive-Linux-x64.tar.gz` · `MiniDrive-Linux-arm64.tar.gz` | Paquet `.deb` (Debian / Ubuntu / Mint) ou archive portable |
-| **Android** | `MiniDrive-Android-arm64-v2.1.0.apk` · `MiniDrive-Android-Universal-v2.1.0.apk` | `arm64` pour smartphones récents, `Universal` pour compatibilité maximale |
+| **Windows 10/11** | `MiniDrive-Setup-v2.1.1-Windows.exe` · `MiniDrive-Portable-Windows-x64.exe` · `MiniDrive-Portable-Windows-arm64.exe` | Installateur natif WebView2 (`.exe`) |
+| **Linux** | `minidrive-desktop_2.1.1_amd64.deb` · `minidrive-desktop_2.1.1_arm64.deb` · `MiniDrive-Linux-x64.tar.gz` · `MiniDrive-Linux-arm64.tar.gz` | Paquet `.deb` (Debian / Ubuntu / Mint) ou archive portable |
+| **Android** | `MiniDrive-Android-arm64-v2.1.1.apk` · `MiniDrive-Android-Universal-v2.1.1.apk` | `arm64` pour smartphones récents, `Universal` pour compatibilité maximale |
 | **macOS & iOS** | Application Web Progressive (**PWA**) | Installer directement depuis Safari / Chrome (*Ajouter au Dock* / *Sur l'écran d'accueil*) |
 
 ### Vérification d'intégrité (SHA-256)
