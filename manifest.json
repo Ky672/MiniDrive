@@ -1,32 +1,32 @@
 {
-  "version": "2.2.0",
-  "versionCode": 220,
-  "publishedAt": "2026-12-10T09:22:48Z",
-  "releaseNotes": "MiniDrive v2.2.0 : Nouveaux profils de déploiement (Particulier, Établissement Scolaire, Professionnel, Personnalisé), Configuration Serveur épurée sans exemples spécialisés, gestion des catégories & groupes d'utilisateurs personnalisables avec glisser-déposer (application immédiate des droits, dossiers partagés dédiés et synchronisation Samba automatique), généralisation de l'onglet Groupes/Équipes/Classes & Transferts et encart explicatif Double des clés Administrateur.",
+  "version": "2.3.0",
+  "versionCode": 230,
+  "publishedAt": "2026-12-10T12:25:42Z",
+  "releaseNotes": "MiniDrive v2.3.0 : Nouvelle page de configuration du Mode Privé (MiniStream derrière le code PIN + raccourci depuis MiniDrive) avec référentiel d'Auteurs/Artistes (auto-détection, fusion, classificateur de dossiers Artiste vs Tag), Catégories de contenu et Groupes de tags préétablis, file de catégorisation à chaque indexation (contenus non classés masqués avec notification et validation rapide par lot), filtrage multi-tags et refonte complète de l'indexeur Mode Privé.",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 23090176,
-      "sha256": "f214cd3bf66e6e8bf4f2975d1a8d36e9c57109b16914ef00602103cc4dbd9dea"
+      "sizeBytes": 23091200,
+      "sha256": "d331030336b98b0c551204741c32b1327bbe9275d864219e5bc792b7c601dea1"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 21379072,
-      "sha256": "1e0b751503c4935276377171ec0bfe879f749b093123da7c0d7b8d583a9a8c34"
+      "sizeBytes": 21380096,
+      "sha256": "cc49c47182d1f1c7216cdb78324ac43b62da9dec5d5c93488f17a05f1e2f28c9"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9105277,
-      "sha256": "8883dccfc3eeafec0dec1ef03009e814266b492a7ad86db932f599a9022e4fba",
+      "sizeBytes": 9105354,
+      "sha256": "3b95051c9e678c0d13c632582cf9c659dd5de6e4d26dcfa8bc9dc7cef863ef3f",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 6934444,
-      "sha256": "f7a37378845654276f67f399f09b24cbaf43ce41fafb746de76e8badb0095b26",
+      "sizeBytes": 6934425,
+      "sha256": "f25701d49e2584acc82bb0769ce06992a31b6b8598e713930fc0f9ec098fc2a1",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.2.0.apk",
-      "sizeBytes": 11249405,
-      "sha256": "f2f62718353f2f53f07402897dc64d77ab01e996a6e99934464d019ec404cb1c"
+      "filename": "MiniDrive-Android-arm64-v2.3.0.apk",
+      "sizeBytes": 11250429,
+      "sha256": "931a2aaecb45f2c0c231be1a195fe8c9f866aa4aa4664372a908b006078662d5"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.2.0.apk",
-      "sizeBytes": 28779808,
-      "sha256": "3557f8282a14189b936481bef58d79e036d20af60e2c00f608bdbc2ec06b31eb"
+      "filename": "MiniDrive-Android-Universal-v2.3.0.apk",
+      "sizeBytes": 28780832,
+      "sha256": "0af6655ada2598c4504dea52672cb0e845999385156d16b91c36ff3aef58f8a9"
     }
   ]
 }
