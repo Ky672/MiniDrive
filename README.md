@@ -37,22 +37,22 @@ flowchart TD
 - **Écosystème intégré** :
   - Édition bureautique locale compatible WOPI (Collabora Online).
   - Portail de streaming multimédia privé et gestion d'impression / numérisation réseau avec contrôle d'accès par utilisateur.
-  - Architecture v2 multi-rôles (**Administrateur**, **Enseignant**, **Étudiant**), assistant de configuration graphique A→Z, export/import de profils complets (`.zip`) et transfert inter-instances pair-à-pair.
+  - Profils de déploiement adaptés (**Particulier**, **Établissement Scolaire**, **Professionnel**, **Personnalisé**), **Configuration Serveur** graphique, catégories et groupes d'utilisateurs personnalisables par glisser-déposer (droits appliqués immédiatement, dossiers partagés dédiés et synchronisation Samba automatique), export/import de profils complets (`.zip`) et transfert inter-instances pair-à-pair.
 - **Sécurité & Mises à jour automatiques** :
   - Authentification renforcée (Argon2id / bcrypt, **Passkeys FIDO2 / WebAuthn** avec vérification biométrique locale, profils rapides sans cookie persistant, sessions navigateur éphémères, 2FA TOTP optionnelle post-Passkey administrable par utilisateur, protection anti-brute-force, protection anti-CSRF, journal d'audit).
   - Mises à jour automatiques des clients Desktop et Android distribuées via **GitHub Releases** en HTTPS avec vérification cryptographique **SHA-256 en temps constant** et liste blanche stricte des sources.
 
 ---
 
-## Télécharger MiniDrive (v2.1.1)
+## Télécharger MiniDrive (v2.2.0)
 
 Les installateurs officiels sont disponibles dans la section **[GitHub Releases](https://github.com/Ky672/MiniDrive/releases/latest)** :
 
 | Plateforme | Paquets disponibles | Recommandation |
 | :--- | :--- | :--- |
-| **Windows 10/11** | `MiniDrive-Setup-v2.1.1-Windows.exe` · `MiniDrive-Portable-Windows-x64.exe` · `MiniDrive-Portable-Windows-arm64.exe` | Installateur natif WebView2 (`.exe`) |
-| **Linux** | `minidrive-desktop_2.1.1_amd64.deb` · `minidrive-desktop_2.1.1_arm64.deb` · `MiniDrive-Linux-x64.tar.gz` · `MiniDrive-Linux-arm64.tar.gz` | Paquet `.deb` (Debian / Ubuntu / Mint) ou archive portable |
-| **Android** | `MiniDrive-Android-arm64-v2.1.1.apk` · `MiniDrive-Android-Universal-v2.1.1.apk` | `arm64` pour smartphones récents, `Universal` pour compatibilité maximale |
+| **Windows 10/11** | `MiniDrive-Setup-v2.2.0-Windows.exe` · `MiniDrive-Portable-Windows-x64.exe` · `MiniDrive-Portable-Windows-arm64.exe` | Installateur natif WebView2 (`.exe`) |
+| **Linux** | `minidrive-desktop_2.2.0_amd64.deb` · `minidrive-desktop_2.2.0_arm64.deb` · `MiniDrive-Linux-x64.tar.gz` · `MiniDrive-Linux-arm64.tar.gz` | Paquet `.deb` (Debian / Ubuntu / Mint) ou archive portable |
+| **Android** | `MiniDrive-Android-arm64-v2.2.0.apk` · `MiniDrive-Android-Universal-v2.2.0.apk` | `arm64` pour smartphones récents, `Universal` pour compatibilité maximale |
 | **macOS & iOS** | Application Web Progressive (**PWA**) | Installer directement depuis Safari / Chrome (*Ajouter au Dock* / *Sur l'écran d'accueil*) |
 
 ### Vérification d'intégrité (SHA-256)

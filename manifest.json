@@ -1,32 +1,32 @@
 {
-  "version": "2.1.1",
-  "versionCode": 211,
-  "publishedAt": "2026-12-10T08:59:04Z",
-  "releaseNotes": "MiniDrive v2.1.1 : Fenêtre Mon Profil (engrenage dans le menu utilisateur) avec modification prénom/nom/téléphone, validation obligatoire sous 1 heure lors d'un changement d'e-mail (retour automatique à l'ancien e-mail sinon), changement de mot de passe obligatoire par lien e-mail, photo de profil (PP 256×256 JPEG sans EXIF) contrôlable par l'Admin selon le profil de déploiement, et sélecteur visuel avec photo de profil dans les partages privés.",
+  "version": "2.2.0",
+  "versionCode": 220,
+  "publishedAt": "2026-12-10T09:22:48Z",
+  "releaseNotes": "MiniDrive v2.2.0 : Nouveaux profils de déploiement (Particulier, Établissement Scolaire, Professionnel, Personnalisé), Configuration Serveur épurée sans exemples spécialisés, gestion des catégories & groupes d'utilisateurs personnalisables avec glisser-déposer (application immédiate des droits, dossiers partagés dédiés et synchronisation Samba automatique), généralisation de l'onglet Groupes/Équipes/Classes & Transferts et encart explicatif Double des clés Administrateur.",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 22978560,
-      "sha256": "a385545ee814f82092a59648ed251c1481e11836b79a330c665dda81af7ca888"
+      "sizeBytes": 23090176,
+      "sha256": "f214cd3bf66e6e8bf4f2975d1a8d36e9c57109b16914ef00602103cc4dbd9dea"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 21278720,
-      "sha256": "a4fa5ad6bec84d91c321f3ce7753da1cb86dfa0f95f9508b6e7844131c43ce6e"
+      "sizeBytes": 21379072,
+      "sha256": "1e0b751503c4935276377171ec0bfe879f749b093123da7c0d7b8d583a9a8c34"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9073268,
-      "sha256": "4bf27da9a6fccd96cca8f47426fd498250bfdcdb6a844ead586562141407e82a",
+      "sizeBytes": 9105277,
+      "sha256": "8883dccfc3eeafec0dec1ef03009e814266b492a7ad86db932f599a9022e4fba",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 6901378,
-      "sha256": "68c4afa616ba2178a455e3d2db12cbdee3e1db592907e0f3adde0df7a58a8e5f",
+      "sizeBytes": 6934444,
+      "sha256": "f7a37378845654276f67f399f09b24cbaf43ce41fafb746de76e8badb0095b26",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.1.1.apk",
-      "sizeBytes": 11223037,
-      "sha256": "9b02cf44cfeff10c543e657630324a3e7ed5d9c6c730049469af4bbbd57b56a6"
+      "filename": "MiniDrive-Android-arm64-v2.2.0.apk",
+      "sizeBytes": 11249405,
+      "sha256": "f2f62718353f2f53f07402897dc64d77ab01e996a6e99934464d019ec404cb1c"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.1.1.apk",
-      "sizeBytes": 28704288,
-      "sha256": "eebf8a0f9bcb35e5da297dfa58b88e9c87e067076dd1330fd966aab322e1085c"
+      "filename": "MiniDrive-Android-Universal-v2.2.0.apk",
+      "sizeBytes": 28779808,
+      "sha256": "3557f8282a14189b936481bef58d79e036d20af60e2c00f608bdbc2ec06b31eb"
     }
   ]
 }
