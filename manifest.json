@@ -1,32 +1,32 @@
 {
-  "version": "2.4.0",
-  "versionCode": 240,
-  "publishedAt": "2026-12-14T20:42:09Z",
-  "releaseNotes": "MiniDrive v2.4.0 : Mini-lecteur vidéo flottant et Picture-in-Picture (style Opera) dans MiniStream (Mode Cinéma et Mode Privé) sur Windows, Linux (fenêtre flottante native Wails Always-On-Top), Android (PiP natif + auto-PiP bouton Accueil) et Apple PWA (Safari), avec mini-lecteur déplaçable/redimensionnable intégré, confidentialité stricte en Mode Privé (métadonnées OS anonymes et fermeture instantanée en Mode Panique) et correction complète de la gestion du plein écran (touche F).",
+  "version": "2.4.1",
+  "versionCode": 241,
+  "publishedAt": "2026-12-14T21:11:05Z",
+  "releaseNotes": "MiniDrive v2.4.1 : Bascule automatique LAN / VPN <-> WAN sur les applications Desktop (Windows, Linux) et Android — un profil serveur unifié accepte une adresse principale LAN/VPN et une adresse WAN de secours (HTTPS vérifié obligatoire), bascule instantanément en cas de coupure sans perte de session ni d'erreur et revient automatiquement sur le LAN/VPN dès son retour.",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 23327744,
-      "sha256": "5bb5200a1fc24db37c76187d1006140093f2f5132980c0720d2e0f3eed592364"
+      "sizeBytes": 23359488,
+      "sha256": "164b562dac2a1ee98e986e997911ad1e364cdd56d24b32a33204e42f264b0d1b"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 21591552,
-      "sha256": "aee3ed8c041e317c2523954caf31e4f73b726d477aec3325b035eeb8cef73a0f"
+      "sizeBytes": 21621248,
+      "sha256": "3944aca532b89c02b0e1068b149193975b6eab145cc77f3bdc0384830a553f67"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9190610,
-      "sha256": "706ab56e9329b0ce23680e2cbd35b209dd99903e9c6d46240d67206edbe66ead",
+      "sizeBytes": 9200536,
+      "sha256": "5ceb74e72a5d109d583ea151dd23ae4032aa25cffc5f793dec7a0913a2373d7f",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7006014,
-      "sha256": "b693487509a578bd99536fff1897008a3d744d6841209d614d68376c32095a97",
+      "sizeBytes": 7015405,
+      "sha256": "f5de443ce04be8611e1abf25f87ad1143594036b144c109371137f8c6adee914",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.4.0.apk",
-      "sizeBytes": 11422457,
-      "sha256": "a566e13cbe2b6fa57d134d16e1d9b29bd168e65090265be487307d48cdbb08d6"
+      "filename": "MiniDrive-Android-arm64-v2.4.1.apk",
+      "sizeBytes": 11452953,
+      "sha256": "ca0bf5bf779c4fe29655f5c1a037bafcbd11382e346a898fabc2539bc390bb79"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.4.0.apk",
-      "sizeBytes": 29331580,
-      "sha256": "f0994ace7ad47bb72a0e6eb9ee49c45171264c7153e3aaa363c9c913856b6b1d"
+      "filename": "MiniDrive-Android-Universal-v2.4.1.apk",
+      "sizeBytes": 29413916,
+      "sha256": "932feb258fc4b514b992965e4e892322639ca14622f9047560a5713d120e3c11"
     }
   ]
 }
