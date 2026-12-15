@@ -1,32 +1,32 @@
 {
-  "version": "2.5.1",
-  "versionCode": 251,
-  "publishedAt": "2026-12-15T18:41:51Z",
-  "releaseNotes": "MiniDrive v2.5.1 : MiniStream Hors-ligne v2 — accès 100 % hors-ligne sans serveur avec sélection 1 clic des comptes locaux enregistrés et pré-cache automatique de l'interface, suppression synchronisée multi-appareils (visionné > 90 % ou retiré de « À regarder plus tard » / « Reprendre la lecture »), sécurité anti-saturation bande passante (pause auto en usage actif + plafond LAN 5 Mo/s / WAN 2 Mo/s + priorité streaming serveur) et suivi temps réel dans « Transferts & Sync ».",
+  "version": "2.6.0",
+  "versionCode": 260,
+  "publishedAt": "2026-12-15T19:58:01Z",
+  "releaseNotes": "MiniDrive v2.6.0 : MiniStream Mode Privé Hors-ligne — liaison directe de dossiers locaux sans doublon (auto-détection en 1 clic des Miroirs PC) et copie en cache local optionnelle configurables dans « Sources Mode Privé », lecture locale prioritaire même en ligne (Local-First), édition/création de tags et catégorisation hors-ligne synchronisés dès reconnexion, vérification PIN PBKDF2 hors-ligne, Mode Panique et suivi dans « Transferts & Sync ».",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 23587328,
-      "sha256": "c0e89afa79bcc6a0259e0205c44e11c104f9671ebb69f7dd60b340fd228608ab"
+      "sizeBytes": 23835648,
+      "sha256": "c096695a143998c97c1f83cbaccac01a35d24e459b7b4a7e5a2710e4e8809722"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 21827072,
-      "sha256": "809ee650d86cedb5ced930554863065f567af65504b37aba9a261ce4f651c080"
+      "sizeBytes": 22053376,
+      "sha256": "101b06776c243e912e42628221a1d4923acba58d272622ec10abad9da126023c"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9285767,
-      "sha256": "3b48b4339e9b22536f8c4c30426355b1d8790844fafc51f591f6704e97961e31",
+      "sizeBytes": 9382674,
+      "sha256": "e8c3ef331ff9aed0ad8827310795e9efacaa11b283486d099ee713faacd897b7",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7096775,
-      "sha256": "f14129c844bd1b817bd53177ad1f349a23b2cbd52ab09ff8697fce828f2251bc",
+      "sizeBytes": 7183971,
+      "sha256": "d9e3f0ade4667011dc9674f4957c9531b7158cf6fa373bb3bc9b6b212af63b66",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.5.1.apk",
-      "sizeBytes": 12068761,
-      "sha256": "34d6d9fadc4aaaa6e5ecee2851cf62a0d5f3c5938c04a7fd3d88902a05ee9e55"
+      "filename": "MiniDrive-Android-arm64-v2.6.0.apk",
+      "sizeBytes": 12314169,
+      "sha256": "81c2664df35eb44c891bc80244d56595f7a47de9552feee240e27b27df2c3279"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.5.1.apk",
-      "sizeBytes": 31280380,
-      "sha256": "5883528e2c4f24b5e0ae1843e9dd17d0930dbb58a5c429afbf3d4d1d7c1ed326"
+      "filename": "MiniDrive-Android-Universal-v2.6.0.apk",
+      "sizeBytes": 32037724,
+      "sha256": "67c65bf207a395b1c2cbc4624edba32a9a386fdc876f841d0b32a787d7da25bf"
     }
   ]
 }
