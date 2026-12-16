@@ -1,32 +1,32 @@
 {
-  "version": "2.6.2",
-  "versionCode": 262,
-  "publishedAt": "2026-12-16T08:14:05Z",
-  "releaseNotes": "MiniDrive v2.6.2 : infobulle flottante rapide au survol des noms de fichiers et dossiers tronqués (vue Grille, vue Liste, résultats de recherche, explorateurs hors-ligne Desktop/PWA, barre d'aperçu et Collabora), affichée uniquement lorsque le nom est coupé, hors overflow-hidden et repositionnée automatiquement aux bords de l'écran.",
+  "version": "2.6.3",
+  "versionCode": 263,
+  "publishedAt": "2026-12-16T12:19:15Z",
+  "releaseNotes": "MiniDrive v2.6.3 : exemption des adresses IP locales (LAN, VPN WireGuard, loopback) pour Cloudflare Turnstile (activée par défaut et configurable dans Supervision → Alertes, avec protection anti-usurpation X-Forwarded-For et en-tête Cache-Control: no-store sur la configuration de connexion).",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 33463232,
-      "sha256": "917112ea382c1c7cecdbac5c0d29fd798b71abbc5b4094ebb09792b363faf5a3"
+      "sizeBytes": 33467328,
+      "sha256": "fe8a0b7fc7da0b52f7007a4eab337f0cea6ce55bf2720326761dcf374286740f"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 31176640,
-      "sha256": "67ff9145a45402ed20f2498de79f69fa0fe68694c7ed63714867e8235d4e1795"
+      "sizeBytes": 31180224,
+      "sha256": "9a716448d4abe6a1c8699a05dd6ddb31e65f9a096cfa616d84f3df375e626f65"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9399772,
-      "sha256": "6da015481b5c6495041165e8a4a6f8d4d154071fe0d3a1f78ec7ec4190e3d475",
+      "sizeBytes": 9401287,
+      "sha256": "e293bf6f8258f36e6412d21c3c1c94c246e64e7e084147d77d7fa3f2ff0743f4",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7200413,
-      "sha256": "c6a76895065f3d76df45f6d84e09530988d2597afcd86f4611daba151d91fc71",
+      "sizeBytes": 7201453,
+      "sha256": "05ba6a8c1d75a3039e38165cb32b2cb99e33657ab3d742ca40f815edefa2d60c",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.6.2.apk",
-      "sizeBytes": 12368377,
-      "sha256": "399608a45053a909bdbe7b2997d768e890b81035be1638f2f3414d0ff8fef4a8"
+      "filename": "MiniDrive-Android-arm64-v2.6.3.apk",
+      "sizeBytes": 12369209,
+      "sha256": "e7e5f7bfce5705313d9d429aba93a1ad5177361898fc3c79769c230a22fb764f"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.6.2.apk",
-      "sizeBytes": 32211388,
-      "sha256": "ce8645465db960c8105723495da33e7814fed234271963f5d69aeecb335ff893"
+      "filename": "MiniDrive-Android-Universal-v2.6.3.apk",
+      "sizeBytes": 32228604,
+      "sha256": "eb0c775727f919757b21a4d36250de64d6969b3346c627dd84529c1fde05a366"
     }
   ]
 }
