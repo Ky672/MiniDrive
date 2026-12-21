@@ -1,32 +1,32 @@
 {
-  "version": "2.8.0",
-  "versionCode": 280,
-  "publishedAt": "2026-12-21T17:46:20Z",
-  "releaseNotes": "MiniDrive v2.8.0 : gestion modulaire de la visibilité multi-groupes et architecture Multi-Agents Samba tolérante aux pannes. Ajoute le droit explicite « Accès multi-groupes » sur les catégories et comptes (permettant aux gestionnaires/enseignants d'accéder aux dossiers partagés de plusieurs groupes sans aucun privilège d'administration ni accès aux fichiers privés), l'option par catégorie « Accessible aux comptes multi-groupes » ainsi que l'affectation nominative fine de groupes partagés supplémentaires par utilisateur. Ajoute le mode Multi-Agents Samba dans Configuration Serveur (100 % rétrocompatible avec le mode Mono-Agent par défaut) : routage dynamique par catégorie et par rôle, appels parallèles à timeout court, tolérance aux pannes avec remontée d'alertes et supervision automatisée par agent, et cloisonnement natif du chiffrement AES-256-GCM (synchronisation des comptes, groupes et dossiers partagés en clair sans exposition des espaces privés chiffrés).",
+  "version": "2.9.0",
+  "versionCode": 290,
+  "publishedAt": "2026-12-21T18:18:03Z",
+  "releaseNotes": "MiniDrive v2.9.0 : configuration modulaire de Collabora Online (Mode Local ou Serveur / Conteneur LXC distant) avec anti-saturation, co-édition temps réel multi-utilisateurs et édition bureautique locale de repli sur MiniDrive Desktop. Ajoute l'onglet « Collabora Online » dans Configuration Serveur (URL interne, callback WOPI, liste blanche IP/CIDR, reverse proxy WebSocket intégré avec blocage des consoles admin, test /hosting/discovery, sonde 04h00 et plafond de sessions simultanées avec libération automatique). Améliore la co-édition temps réel Collabora (identifiants propriétaires/utilisateurs distincts, indicateur de co-éditeurs actifs et détection de conflit WOPI) et ajoute l'édition locale de repli sur MiniDrive Desktop (Windows & Linux) : bannière de confirmation 1-clic en cas d'indisponibilité/saturation Collabora (et action manuelle « Ouvrir en local »), cache privé 0600, ouverture dans LibreOffice / Microsoft Office, synchronisation automatique sur chaque Ctrl+S (chiffrement AES-256-GCM préservé), protection anti-écrasement par copie de conflit et nettoyage automatique.",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 33668032,
-      "sha256": "fcf703946829585683175492dd27bc86e1fa53ff6188cd4dd47d2a3e32ad2457"
+      "sizeBytes": 33862080,
+      "sha256": "ba5977076c69632ccfe42ae9beac991449674f45bdff57a4ee11e6e9ad475a6f"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 31358912,
-      "sha256": "032e6e26a4be7c5b0c61cbfdaaf59fff0c9ee317a66f6dd6f2ac4925b99ca3cb"
+      "sizeBytes": 31538632,
+      "sha256": "e6f2f9574ea95adf633b3322e1b68db22b5022813d062a89534a3fbdeb505fbb"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9454358,
-      "sha256": "4846c19d0dcaa174cfb63c4b5f7a98d87b8762667a7b3ab4b432b595ac377ab7",
+      "sizeBytes": 9505715,
+      "sha256": "c2ec6dc7d737282ac1488154454580570caeb4f0c812234f9919c4e69e575b5e",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7247019,
-      "sha256": "2874756ae13f2f92521744df8ac0896c99d83d936e5acf16f107ea6df577d15e",
+      "sizeBytes": 7295232,
+      "sha256": "49c90b3674f2b9068921e55f2a24216e3490fe7b144e06244cd0c4bc36df1d5f",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.8.0.apk",
-      "sizeBytes": 12406905,
-      "sha256": "cc444682840dad24ef9e74a78de50095bebb1ea42b0e0f2dd29c05b47db0a156"
+      "filename": "MiniDrive-Android-arm64-v2.9.0.apk",
+      "sizeBytes": 12497497,
+      "sha256": "edfeb8894ff89b1a8309139e4d2331838313bd0248ab0c5fa8f1cd597ab12f78"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.8.0.apk",
-      "sizeBytes": 32332444,
-      "sha256": "42b12a2b84d35324a0e25aae4047844fe7618054577334c69378d242175c9559"
+      "filename": "MiniDrive-Android-Universal-v2.9.0.apk",
+      "sizeBytes": 32591452,
+      "sha256": "e87d6882acb7c83258b6a8c2a39655e2f27321f861ddfe33f2f9672604fd0f5d"
     }
   ]
 }
