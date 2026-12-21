@@ -1,32 +1,32 @@
 {
-  "version": "2.9.0",
-  "versionCode": 290,
-  "publishedAt": "2026-12-21T18:18:03Z",
-  "releaseNotes": "MiniDrive v2.9.0 : configuration modulaire de Collabora Online (Mode Local ou Serveur / Conteneur LXC distant) avec anti-saturation, co-édition temps réel multi-utilisateurs et édition bureautique locale de repli sur MiniDrive Desktop. Ajoute l'onglet « Collabora Online » dans Configuration Serveur (URL interne, callback WOPI, liste blanche IP/CIDR, reverse proxy WebSocket intégré avec blocage des consoles admin, test /hosting/discovery, sonde 04h00 et plafond de sessions simultanées avec libération automatique). Améliore la co-édition temps réel Collabora (identifiants propriétaires/utilisateurs distincts, indicateur de co-éditeurs actifs et détection de conflit WOPI) et ajoute l'édition locale de repli sur MiniDrive Desktop (Windows & Linux) : bannière de confirmation 1-clic en cas d'indisponibilité/saturation Collabora (et action manuelle « Ouvrir en local »), cache privé 0600, ouverture dans LibreOffice / Microsoft Office, synchronisation automatique sur chaque Ctrl+S (chiffrement AES-256-GCM préservé), protection anti-écrasement par copie de conflit et nettoyage automatique.",
+  "version": "2.10.0",
+  "versionCode": 2100,
+  "publishedAt": "2026-12-21T18:48:29Z",
+  "releaseNotes": "MiniDrive v2.10.0 : authentification générique Portail Captif / NAC (compatible PacketFence, RADIUS et contrôleurs Wi-Fi) avec routage VLAN dynamique, SSO éphémère post-bascule sécurisé et droit dédié « Accès réseau / Portail Captif (NAC) ». Ajoute l'endpoint interne sécurisé POST /api/internal/nac-verify (liste blanche CIDR directe refusant tout proxy externe, jeton Bearer rotatif en temps constant, limitation anti-brute-force/verrouillage, vérification Argon2id et calcul dynamique du VLAN / rôle cible par catégorie, rôle ou règle par défaut). Ajoute le SSO éphémère à usage unique POST /api/auth/nac-sso (/#nac_token=..., durée configurable 10–60 s, haché SHA-256) avec verrou strict anti-quarantaine et vérification CIDR du VLAN cible, reprise automatique côté client pendant la bascule réseau et préservation absolue de la 2FA TOTP (zéro contournement). Ajoute le droit « Accès réseau / Portail Captif (NAC) » activé par défaut sur les catégories et comptes utilisateurs, l'onglet « Portail Captif / NAC » dans Configuration Serveur (éditeur de règles VLAN dynamiques + générateur de kit d'intégration PacketFence / reverse proxy) et la sonde automatique 04h00 dans Supervision.",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 33862080,
-      "sha256": "ba5977076c69632ccfe42ae9beac991449674f45bdff57a4ee11e6e9ad475a6f"
+      "sizeBytes": 33970112,
+      "sha256": "6714148c32fcf7390629fab166bd58eee276678427165e03b03bddd89d6c8608"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 31538632,
-      "sha256": "e6f2f9574ea95adf633b3322e1b68db22b5022813d062a89534a3fbdeb505fbb"
+      "sizeBytes": 31635400,
+      "sha256": "84e9820aaa0cdb4e4432912c7cc848551a82fb6cfd9bf6e698624589e88053b5"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9505715,
-      "sha256": "c2ec6dc7d737282ac1488154454580570caeb4f0c812234f9919c4e69e575b5e",
+      "sizeBytes": 9537350,
+      "sha256": "607af9707e29314cce5b769bbe3cabf82008a838dca98801b9c2f5c8354cc1d9",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7295232,
-      "sha256": "49c90b3674f2b9068921e55f2a24216e3490fe7b144e06244cd0c4bc36df1d5f",
+      "sizeBytes": 7321332,
+      "sha256": "4d95edfe422492f9fdae843298194b06a33594b0e0eb9f543eb4f6ae43621d2b",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.9.0.apk",
-      "sizeBytes": 12497497,
-      "sha256": "edfeb8894ff89b1a8309139e4d2331838313bd0248ab0c5fa8f1cd597ab12f78"
+      "filename": "MiniDrive-Android-arm64-v2.10.0.apk",
+      "sizeBytes": 12518745,
+      "sha256": "ce9bcbcae862476116073ee9735651dd5e7771a76d60882d2427e7565e818720"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.9.0.apk",
-      "sizeBytes": 32591452,
-      "sha256": "e87d6882acb7c83258b6a8c2a39655e2f27321f861ddfe33f2f9672604fd0f5d"
+      "filename": "MiniDrive-Android-Universal-v2.10.0.apk",
+      "sizeBytes": 32678236,
+      "sha256": "ee09892b53467f8dda795b47114fc31c65e553df9d6052b053c4fc9a55bf8dab"
     }
   ]
 }
