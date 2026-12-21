@@ -1,32 +1,32 @@
 {
-  "version": "2.7.0",
-  "versionCode": 270,
-  "publishedAt": "2026-12-21T16:43:35Z",
-  "releaseNotes": "MiniDrive v2.7.0 : correction de sécurité critique sur les numérisations Imprimante — stockage strictement privé et chiffré AES-256-GCM dans « Mon Drive / Scans Imprimante/ » (documents, scans en attente et aperçus PDF), isolation stricte par propriétaire sur tous les endpoints (aucun autre utilisateur ni compte admin ne voit vos scans), accès basé sur le droit Imprimante sans nécessiter Commun, en-têtes anti-cache (no-store) et purge 30 jours limitée aux fichiers restés dans « Scans Imprimante/ ». Accompagne MiniStream v2.7.0 : barre de progression précise à la seconde (H:MM:SS / M:SS) avec infobulle temporelle au survol et au glisser en Mode Cinéma et en Mode Privé (lecteur complet, plein écran et mini-lecteur).",
+  "version": "2.8.0",
+  "versionCode": 280,
+  "publishedAt": "2026-12-21T17:46:20Z",
+  "releaseNotes": "MiniDrive v2.8.0 : gestion modulaire de la visibilité multi-groupes et architecture Multi-Agents Samba tolérante aux pannes. Ajoute le droit explicite « Accès multi-groupes » sur les catégories et comptes (permettant aux gestionnaires/enseignants d'accéder aux dossiers partagés de plusieurs groupes sans aucun privilège d'administration ni accès aux fichiers privés), l'option par catégorie « Accessible aux comptes multi-groupes » ainsi que l'affectation nominative fine de groupes partagés supplémentaires par utilisateur. Ajoute le mode Multi-Agents Samba dans Configuration Serveur (100 % rétrocompatible avec le mode Mono-Agent par défaut) : routage dynamique par catégorie et par rôle, appels parallèles à timeout court, tolérance aux pannes avec remontée d'alertes et supervision automatisée par agent, et cloisonnement natif du chiffrement AES-256-GCM (synchronisation des comptes, groupes et dossiers partagés en clair sans exposition des espaces privés chiffrés).",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 33524672,
-      "sha256": "5c5fcef3976623583775e980c3d06e74517fa3fd9416139e088be5390bdd9d39"
+      "sizeBytes": 33668032,
+      "sha256": "fcf703946829585683175492dd27bc86e1fa53ff6188cd4dd47d2a3e32ad2457"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 31231432,
-      "sha256": "327f0b48ef203a88bb2ad05ae649b1b448a58ab0ddbacfab738a95c7ca7a8ce0"
+      "sizeBytes": 31358912,
+      "sha256": "032e6e26a4be7c5b0c61cbfdaaf59fff0c9ee317a66f6dd6f2ac4925b99ca3cb"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9415879,
-      "sha256": "3603f2dabf665553913bad547ec4d1c05ea5e7ee7e80cdb1699de3262ddbfada",
+      "sizeBytes": 9454358,
+      "sha256": "4846c19d0dcaa174cfb63c4b5f7a98d87b8762667a7b3ab4b432b595ac377ab7",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7213623,
-      "sha256": "4e51b9d66db5826e84da8b377a7ecc3179727f7013827f5367626a4b360fd9d1",
+      "sizeBytes": 7247019,
+      "sha256": "2874756ae13f2f92521744df8ac0896c99d83d936e5acf16f107ea6df577d15e",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.7.0.apk",
-      "sizeBytes": 12379673,
-      "sha256": "d9b479fbc28d5b856bc35372e15604d8b619929f2f6dd50ae4c0ad3e256ac986"
+      "filename": "MiniDrive-Android-arm64-v2.8.0.apk",
+      "sizeBytes": 12406905,
+      "sha256": "cc444682840dad24ef9e74a78de50095bebb1ea42b0e0f2dd29c05b47db0a156"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.7.0.apk",
-      "sizeBytes": 32239708,
-      "sha256": "1345e4177aabc006c2cada194708e2e6c24e7f7d4e9db4c45c6fcd61b5b38cf8"
+      "filename": "MiniDrive-Android-Universal-v2.8.0.apk",
+      "sizeBytes": 32332444,
+      "sha256": "42b12a2b84d35324a0e25aae4047844fe7618054577334c69378d242175c9559"
     }
   ]
 }
