@@ -1,32 +1,32 @@
 {
-  "version": "2.6.4",
-  "versionCode": 264,
-  "publishedAt": "2026-12-17T17:18:05Z",
-  "releaseNotes": "MiniDrive v2.6.4 : fiabilisation de la synchronisation Mode Privé hors-ligne (cache négatif avec backoff sur les vignettes en échec HTTP 404/410/403, rejet des réponses non-image, arrêt immédiat sur session verrouillée 401/423, réinitialisation manuelle au clic sur Synchroniser et indicateur de vignettes indisponibles) et exclusion des dossiers temporaires .tmp.driveupload/.tmp.drivedownload et fichiers .syncthing.* dans les Miroirs PC. Accompagne MiniStream v2.6.4 (résolution des vignettes #group:/#series:, préservation du cache MDENC01 au scan, re-liaison automatique durable des œuvres déplacées/renommées sans perte de tags ni favoris, support .jfif et alias oneshot).",
+  "version": "2.7.0",
+  "versionCode": 270,
+  "publishedAt": "2026-12-21T16:43:35Z",
+  "releaseNotes": "MiniDrive v2.7.0 : correction de sécurité critique sur les numérisations Imprimante — stockage strictement privé et chiffré AES-256-GCM dans « Mon Drive / Scans Imprimante/ » (documents, scans en attente et aperçus PDF), isolation stricte par propriétaire sur tous les endpoints (aucun autre utilisateur ni compte admin ne voit vos scans), accès basé sur le droit Imprimante sans nécessiter Commun, en-têtes anti-cache (no-store) et purge 30 jours limitée aux fichiers restés dans « Scans Imprimante/ ». Accompagne MiniStream v2.7.0 : barre de progression précise à la seconde (H:MM:SS / M:SS) avec infobulle temporelle au survol et au glisser en Mode Cinéma et en Mode Privé (lecteur complet, plein écran et mini-lecteur).",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 33479104,
-      "sha256": "b53f651f5a3f98f065525e1e5809514178d2b7c7923d41bc3cc36cf6652019e1"
+      "sizeBytes": 33524672,
+      "sha256": "5c5fcef3976623583775e980c3d06e74517fa3fd9416139e088be5390bdd9d39"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 31192000,
-      "sha256": "727ea12b99f50bea19dfe3ad43880713d253ca8243296ddd5cc543bc129208e6"
+      "sizeBytes": 31231432,
+      "sha256": "327f0b48ef203a88bb2ad05ae649b1b448a58ab0ddbacfab738a95c7ca7a8ce0"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9404663,
-      "sha256": "1220bfa124128e727e1481c1f147b3a484db5400d6fbffb9ca74e81d91ef7cb5",
+      "sizeBytes": 9415879,
+      "sha256": "3603f2dabf665553913bad547ec4d1c05ea5e7ee7e80cdb1699de3262ddbfada",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7205017,
-      "sha256": "4ce5a59b4279f3068e1c5f0cb596be498eec610202b1f0c27af8a59e77fbe0b8",
+      "sizeBytes": 7213623,
+      "sha256": "4e51b9d66db5826e84da8b377a7ecc3179727f7013827f5367626a4b360fd9d1",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.6.4.apk",
-      "sizeBytes": 12379129,
-      "sha256": "25033913c226570d0bee0fbf75928cf98b2c29a73968d24477feaa900554edc0"
+      "filename": "MiniDrive-Android-arm64-v2.7.0.apk",
+      "sizeBytes": 12379673,
+      "sha256": "d9b479fbc28d5b856bc35372e15604d8b619929f2f6dd50ae4c0ad3e256ac986"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.6.4.apk",
-      "sizeBytes": 32239132,
-      "sha256": "df2f9d0cac5f6363d768e1e402473f590c9097667793ca2ddb7d1ef8340be9f8"
+      "filename": "MiniDrive-Android-Universal-v2.7.0.apk",
+      "sizeBytes": 32239708,
+      "sha256": "1345e4177aabc006c2cada194708e2e6c24e7f7d4e9db4c45c6fcd61b5b38cf8"
     }
   ]
 }
