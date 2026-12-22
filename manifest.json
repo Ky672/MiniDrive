@@ -1,32 +1,32 @@
 {
-  "version": "2.10.0",
-  "versionCode": 2100,
-  "publishedAt": "2026-12-21T18:48:29Z",
-  "releaseNotes": "MiniDrive v2.10.0 : authentification générique Portail Captif / NAC (compatible PacketFence, RADIUS et contrôleurs Wi-Fi) avec routage VLAN dynamique, SSO éphémère post-bascule sécurisé et droit dédié « Accès réseau / Portail Captif (NAC) ». Ajoute l'endpoint interne sécurisé POST /api/internal/nac-verify (liste blanche CIDR directe refusant tout proxy externe, jeton Bearer rotatif en temps constant, limitation anti-brute-force/verrouillage, vérification Argon2id et calcul dynamique du VLAN / rôle cible par catégorie, rôle ou règle par défaut). Ajoute le SSO éphémère à usage unique POST /api/auth/nac-sso (/#nac_token=..., durée configurable 10–60 s, haché SHA-256) avec verrou strict anti-quarantaine et vérification CIDR du VLAN cible, reprise automatique côté client pendant la bascule réseau et préservation absolue de la 2FA TOTP (zéro contournement). Ajoute le droit « Accès réseau / Portail Captif (NAC) » activé par défaut sur les catégories et comptes utilisateurs, l'onglet « Portail Captif / NAC » dans Configuration Serveur (éditeur de règles VLAN dynamiques + générateur de kit d'intégration PacketFence / reverse proxy) et la sonde automatique 04h00 dans Supervision.",
+  "version": "3.0.0",
+  "versionCode": 3000,
+  "publishedAt": "2026-12-22T15:04:52Z",
+  "releaseNotes": "MiniDrive v3.0.0 : architecture majeure Serveur d'Impression modulaire et interconnectable (mode Direct interne rétrocompatible par défaut ou mode Serveur d'Impression distant dédié) avec binaires autonomes « minidrive-print-server » et « minidrive-print-client » (portail Web « Impression seule » sans accès Drive). Ajoute la gouvernance complète des sources d'impression dynamiques (création par catégorie, rôle ou portail externe avec clé API isolée + liste blanche IP/CIDR) : interrupteur ON/OFF instantané, file globale prioritaire (1–100) avec pause/reprise/annulation/repriorisation, quotas pages/jour et max pages/impression, déblocage 1-clic des quotas, forçage Noir & Blanc et recto-verso, plages horaires, sanitisation PDF Ghostscript (-dSAFER) avec comptage exact des pages avant impression, statistiques de consommation et mode secours CUPS IPP/IPPS durci (JobPrivateValues). Ajoute les droits fins « Gestionnaire d'impression » (canManagePrint) et « Exemption quotas & forçage N&B / recto-verso » (canBypassPrintQuota) sur les catégories et comptes utilisateurs, l'onglet « Serveur d'Impression » dans Configuration Serveur et Administration, la sonde automatique 04h00 et le générateur de kits de déploiement systemd/CUPS.",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "amd64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
-      "sizeBytes": 33970112,
-      "sha256": "6714148c32fcf7390629fab166bd58eee276678427165e03b03bddd89d6c8608"
+      "sizeBytes": 34513344,
+      "sha256": "c35d2e615b3efc81d86caa895734e790d1e327b6beff58896fde67b4cf92a22e"
     },
     {
       "platform": "windows",
       "arch": "arm64",
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
-      "sizeBytes": 31635400,
-      "sha256": "84e9820aaa0cdb4e4432912c7cc848551a82fb6cfd9bf6e698624589e88053b5"
+      "sizeBytes": 32124352,
+      "sha256": "bcdb4a52679b67cc66f261459bbc6618c385865762c6d5b28e3aff74af4d835c"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9537350,
-      "sha256": "607af9707e29314cce5b769bbe3cabf82008a838dca98801b9c2f5c8354cc1d9",
+      "sizeBytes": 9678227,
+      "sha256": "2115716310790978aead851399ba3787ec54b342481ea935b3972130def50985",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7321332,
-      "sha256": "4d95edfe422492f9fdae843298194b06a33594b0e0eb9f543eb4f6ae43621d2b",
+      "sizeBytes": 7442253,
+      "sha256": "ffa0221af964a4b38a26cf672220d71d06ed8011007c26a4a0d43c489a20cc4c",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v2.10.0.apk",
-      "sizeBytes": 12518745,
-      "sha256": "ce9bcbcae862476116073ee9735651dd5e7771a76d60882d2427e7565e818720"
+      "filename": "MiniDrive-Android-arm64-v3.0.0.apk",
+      "sizeBytes": 12569945,
+      "sha256": "8d96a47db78b75be65b00e8aecc3ed9efc80c30ec9bff32bd3cc6b1e839b0d37"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v2.10.0.apk",
-      "sizeBytes": 32678236,
-      "sha256": "ee09892b53467f8dda795b47114fc31c65e553df9d6052b053c4fc9a55bf8dab"
+      "filename": "MiniDrive-Android-Universal-v3.0.0.apk",
+      "sizeBytes": 32827804,
+      "sha256": "5e4434404229e7d460c34e631366751a1575d19a7b7bf8f4cc09519fb8a7f456"
     }
   ]
 }
