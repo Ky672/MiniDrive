@@ -1,8 +1,8 @@
 {
-  "version": "3.0.0",
-  "versionCode": 3000,
-  "publishedAt": "2026-12-22T15:04:52Z",
-  "releaseNotes": "MiniDrive v3.0.0 : architecture majeure Serveur d'Impression modulaire et interconnectable (mode Direct interne rétrocompatible par défaut ou mode Serveur d'Impression distant dédié) avec binaires autonomes « minidrive-print-server » et « minidrive-print-client » (portail Web « Impression seule » sans accès Drive). Ajoute la gouvernance complète des sources d'impression dynamiques (création par catégorie, rôle ou portail externe avec clé API isolée + liste blanche IP/CIDR) : interrupteur ON/OFF instantané, file globale prioritaire (1–100) avec pause/reprise/annulation/repriorisation, quotas pages/jour et max pages/impression, déblocage 1-clic des quotas, forçage Noir & Blanc et recto-verso, plages horaires, sanitisation PDF Ghostscript (-dSAFER) avec comptage exact des pages avant impression, statistiques de consommation et mode secours CUPS IPP/IPPS durci (JobPrivateValues). Ajoute les droits fins « Gestionnaire d'impression » (canManagePrint) et « Exemption quotas & forçage N&B / recto-verso » (canBypassPrintQuota) sur les catégories et comptes utilisateurs, l'onglet « Serveur d'Impression » dans Configuration Serveur et Administration, la sonde automatique 04h00 et le générateur de kits de déploiement systemd/CUPS.",
+  "version": "3.1.0",
+  "versionCode": 3100,
+  "publishedAt": "2026-12-26T12:48:30Z",
+  "releaseNotes": "MiniDrive & MiniStream v3.1.0 : amélioration complète du catalogue Mode Privé et nouvel agent local d'auto-tagging IA des Scans (100 % local via ONNX Runtime, zéro cloud). Corrige la troncature silencieuse à 120 éléments dans les catégories et formats du Mode Privé grâce à une pagination complète (« Charger plus » et « Tout afficher ») avec tri (Récents, Titre, Artiste, Pages), ajoute la grille paginée « Tout le catalogue » directement dans l'onglet « Tout » ainsi que le badge et le filtre « Non classé » pour les contenus sans catégorie personnalisée. Ajoute le moteur hybride local d'auto-tagging des Scans (hors vidéos) : liaison déterministe Artistes, détection colorimétrique, vision locale ONNX multi-planches avec auto-calibration à partir des œuvres déjà taguées, application automatique à haute confiance sans jamais supprimer les tags manuels et file de validation en 1 clic dans le Studio Mode Privé (onglet « Auto-Tag IA ») + bouton d'auto-tagging par fiche. Inclut l'architecture Serveur d'Impression modulaire v3.0.0, le Portail Captif NAC v2.10.0, Collabora Online local/distant v2.9.0 et le Multi-Groupes / Multi-Agents Samba v2.8.0.",
   "artifacts": [
     {
       "platform": "windows",
@@ -10,7 +10,7 @@
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-x64.exe",
       "sizeBytes": 34513344,
-      "sha256": "c35d2e615b3efc81d86caa895734e790d1e327b6beff58896fde67b4cf92a22e"
+      "sha256": "30c674c2e5f8a46a4d9c10bf85bac4b07d9b8eb96b03056c230dc375e7ad377f"
     },
     {
       "platform": "windows",
@@ -18,15 +18,15 @@
       "kind": "binary",
       "filename": "MiniDrive-Portable-Windows-arm64.exe",
       "sizeBytes": 32124352,
-      "sha256": "bcdb4a52679b67cc66f261459bbc6618c385865762c6d5b28e3aff74af4d835c"
+      "sha256": "7e3ef8ec8d4881592c48b9861817725a8809cb5542e71dbb13561c9feb92624f"
     },
     {
       "platform": "linux",
       "arch": "amd64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-x64.tar.gz",
-      "sizeBytes": 9678227,
-      "sha256": "2115716310790978aead851399ba3787ec54b342481ea935b3972130def50985",
+      "sizeBytes": 9678234,
+      "sha256": "c27ec5b32ff7cb21eaaa4a1714beb4e7ee99aaceda2baafcdc5c2e39aae5b83e",
       "binaryInArchive": "MiniDrive-Linux-x64/minidrive-desktop"
     },
     {
@@ -34,25 +34,25 @@
       "arch": "arm64",
       "kind": "tar.gz",
       "filename": "MiniDrive-Linux-arm64.tar.gz",
-      "sizeBytes": 7442253,
-      "sha256": "ffa0221af964a4b38a26cf672220d71d06ed8011007c26a4a0d43c489a20cc4c",
+      "sizeBytes": 7442275,
+      "sha256": "08a4fe43a96a80cae4625d58989687b4678a6f0f4764da74f34396c7b23879b1",
       "binaryInArchive": "MiniDrive-Linux-arm64/minidrive-desktop"
     },
     {
       "platform": "android",
       "arch": "arm64",
       "kind": "apk",
-      "filename": "MiniDrive-Android-arm64-v3.0.0.apk",
+      "filename": "MiniDrive-Android-arm64-v3.1.0.apk",
       "sizeBytes": 12569945,
-      "sha256": "8d96a47db78b75be65b00e8aecc3ed9efc80c30ec9bff32bd3cc6b1e839b0d37"
+      "sha256": "53c5d69a883387c67aafc1d83cf5d20f0358f5337004920e6513dda54b172096"
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "apk",
-      "filename": "MiniDrive-Android-Universal-v3.0.0.apk",
+      "filename": "MiniDrive-Android-Universal-v3.1.0.apk",
       "sizeBytes": 32827804,
-      "sha256": "5e4434404229e7d460c34e631366751a1575d19a7b7bf8f4cc09519fb8a7f456"
+      "sha256": "564ca05520b182b867987389b1285fd8d5172003b01b9a1251fffb1bcb67396b"
     }
   ]
 }
